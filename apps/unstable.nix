@@ -61,6 +61,7 @@
     bubblewrap
     sigil
     agent-browser
+    paseo-desktop
     (callPackage ./apifox.nix { })
     (writeShellScriptBin "envjs" ''
       set -euo pipefail
@@ -77,7 +78,6 @@
         exec "$@"
       fi
     '')
-    jetbrains.datagrip
     kdePackages.kcharselect
     kdePackages.kleopatra
     kdePackages.kdenlive

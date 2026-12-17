@@ -41,7 +41,9 @@
       "v4l2loopback"
     ];
     extraModulePackages = [
-      config.boot.kernelPackages.v4l2loopback
+      (config.boot.kernelPackages.v4l2loopback.overrideAttrs (old: {
+        installFlags = (old.installFlags or [ ]) ++ [ "DEPMOD=true" ];
+      }))
     ];
     kernelParams = [
       "intel_iommu=on"

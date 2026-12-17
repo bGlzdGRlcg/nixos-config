@@ -1,10 +1,12 @@
 { pkgs, ... }:
 {
   virtualisation = {
-    containers.registries.settings.registries.search.registries = [
-      "docker.io"
-      "quay.io"
-    ];
+    containers.registries.settings = {
+      unqualified-search-registries = [
+        "docker.io"
+        "quay.io"
+      ];
+    };
     podman = {
       enable = true;
       dockerCompat = true;
