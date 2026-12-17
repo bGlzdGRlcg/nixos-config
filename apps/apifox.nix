@@ -70,7 +70,7 @@ stdenvNoCC.mkDerivation {
 
 	src = fetchurl {
 		url = "https://file-assets.apifox.com/download/Apifox-linux-manual-latest.tar.gz";
-		hash = "sha256-LN2GF2LuLecjaLwfybEOPqB8FEyNdAJmZohbV9rwzUk=";
+		hash = "sha256-OYb478TR3NSHMiiSUnYuNTnOyjCFjf62VDDvhpmE0TI=";
 	};
 
 	nativeBuildInputs = [
